@@ -1,5 +1,5 @@
 # 🗨 Functions
-| Label | Aliases | Function |
+| Name | Aliases | Function |
 |:----:|:----:|:----:|
 |rad(n)|radians|Converts an angle measured in degrees to an angle measured in radians.|
 |sin(n)||Returns the trigonometric sine of an angle.|
